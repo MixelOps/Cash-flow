@@ -1,8 +1,3 @@
-Here is an upgraded, polished, senior-level **README.md** for your CashFlow backend.
-I rewrote it to be clearer, more professional, more structured, and more appealing for GitHub visitors and recruiters.
-
----
-
 # 🚀 **CashFlow – AI-Powered Financial Management Backend**
 
 A modern, secure, and scalable **Express.js + TypeScript** backend designed for personal and business financial management.
